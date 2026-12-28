@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nguyen Trong Dai — AI Engineer Intern | CV</title>
+  <meta
+    name="description"
+    content="Curriculum Vitae of Nguyen Trong Dai — AI Engineer Intern specializing in Spatio-Temporal Graph Modeling, Computer Vision, Time-Series Forecasting, and Full-Stack AI Systems."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;500&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="toolbar no-print" role="region" aria-label="CV actions">
+    <div class="toolbar-inner">
+      <span class="toolbar-brand">Nguyen Trong Dai · CV</span>
+      <div class="toolbar-actions">
+        <a class="btn btn-primary" href="assets/Nguyen-Trong-Dai-CV.pdf" download="Nguyen-Trong-Dai-CV.pdf">
+          Download PDF
+        </a>
+        <button class="btn btn-secondary" type="button" onclick="window.print()">
+          Print A4
+        </button>
+        <a class="btn btn-ghost" href="latex/main.tex">
+          LaTeX Source
+        </a>
+        <button class="btn btn-ghost" type="button" id="theme-toggle" aria-label="Toggle dark mode">
+          Dark Mode
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <main class="cv-page">
+    <article class="cv-sheet">
+      <!-- HEADER & EDUCATION -->
+      <header class="cv-header">
+        <div class="header-main">
+          <div class="identity">
+            <h1>Nguyen Trong Dai</h1>
+            <span class="role-badge">AI Engineer Intern</span>
+          </div>
+
+          <ul class="contact-grid">
+            <li><span class="label">Location:</span> Hai Phong, Vietnam</li>
+            <li><span class="label">Mobile:</span> <a href="tel:+84969591506">+84 969 591 506</a></li>
+            <li><span class="label">Email:</span> <a href="mailto:nguyentrongdai1506@gmail.com">nguyentrongdai1506@gmail.com</a></li>
+            <li><span class="label">GitHub:</span> <a href="https://github.com/Dai-Nguyen1506" target="_blank" rel="noopener noreferrer">github.com/Dai-Nguyen1506</a></li>
+            <li><span class="label">LinkedIn:</span> <a href="https://www.linkedin.com/in/nguy%E1%BB%85n-%C4%91%E1%BA%A1i-79a145358/" target="_blank" rel="noopener noreferrer">linkedin.com/in/nguyen-dai</a></li>
+            <li><span class="label">Kaggle:</span> <a href="https://www.kaggle.com/daitoo" target="_blank" rel="noopener noreferrer">kaggle.com/daitoo</a></li>
+          </ul>
+
+          <section class="cv-section education-inline">
+            <h2>Education</h2>
+            <div class="edu-row">
+              <strong>National Economics University (NEU)</strong>
+              <span class="accent-date">2024 – Expected 2028</span>
+            </div>
+            <div class="edu-row">
+              <span>Bachelor of Artificial Intelligence</span>
+              <span>Current GPA: <strong>3.42 / 4.00</strong> (8.12 / 10)</span>
+            </div>
+            <p class="edu-line"><em>Scholarship:</em> Semester Academic Scholarship (Semester 3)</p>
+            <p class="edu-line">
+              <strong>Relevant Coursework:</strong> Machine Learning, Deep Learning, Data Structures &amp; Algorithms, Database Systems, Probability &amp; Statistics
+            </p>
+          </section>
+        </div>
+
+        <div class="header-photo">
+          <img src="assets/photo.jpg" alt="Portrait of Nguyen Trong Dai" />
+        </div>
+      </header>
+
+      <!-- PROJECTS -->
+      <section class="cv-section">
+        <h2>Projects</h2>
+
+        <article class="project-item">
+          <div class="project-head">
+            <div class="project-title-wrap">
+              <h3>Freeway High-Density Traffic Early Warning System</h3>
+              <a class="repo-pill" href="https://github.com/Dai-Nguyen1506/gat-traffic-warning" target="_blank" rel="noopener noreferrer">GitHub</a>
+            </div>
+            <span class="project-meta">Personal Research · Nov 2026 – Dec 2026</span>
+          </div>
+          <p class="tech-stack">Tech Stack: Python, PyTorch, Scikit-learn, NetworkX, NumPy, Pandas, LaTeX (IEEE / Beamer)</p>
+          <ul class="bullet-list">
+            <li>
+              <strong>Early Warning Formulation:</strong> Defined sustained high-density congestion onset across 15/30/60-min horizons via a self-calibrated fundamental diagram rule (<em>v</em> &lt; 0.60 <em>v</em><sub>ff</sub> and <em>o</em> &gt; <em>o</em><sub>sat</sub> at 90% peak capacity) with persistence filtering (<em>D</em><sub>min</sub> preserving &ge; 95% duration mass) and Chen et al. (2003) neighbor-pair imputation (0 residual faults).
+            </li>
+            <li>
+              <strong>Asymmetric Pinball Loss:</strong> Replaced symmetric L1/L2 regression (which smooths toward the median and misses onset tails) with <strong>Asymmetric Pinball Loss</strong> (<em>q</em><sub>Occ</sub> = 0.90, <em>q</em><sub>Speed</sub> = 0.10) on a bidirectional diffusion graph GRU (<strong>BiDiff-GRU</strong>), improving 60-min Episode DR by <strong>+70.6 pts</strong> on <strong>PeMS08</strong> (<strong>19.93% &rarr; 90.53%</strong>, <strong>38.16 min</strong> lead time, <strong>1.22% FAR</strong>).
+            </li>
+            <li>
+              <strong>Cross-City Generalization:</strong> Validated 6 inductive models in <strong>zero-shot transfer</strong> (<strong>PeMS08 &rarr; PeMS04</strong>), reaching <strong>88.65% Episode DR</strong> (<strong>1.92% FAR</strong>) with BiDiff-GRU and <strong>92.06% DR</strong> with GBDT-2Way; authored a 5-page IEEE paper and 20-slide Beamer deck.
+            </li>
+          </ul>
+        </article>
+
+        <article class="project-item">
+          <div class="project-head">
+            <div class="project-title-wrap">
+              <h3>Face Anti-Spoofing Detection System</h3>
+              <a class="repo-pill" href="https://github.com/Dai-Nguyen1506/face-anti-spoofing" target="_blank" rel="noopener noreferrer">GitHub</a>
+            </div>
+            <span class="project-meta">Personal Project · Oct 2026 – Dec 2026</span>
+          </div>
+          <p class="tech-stack">Tech Stack: Python, TensorFlow/Keras, OpenCV, MediaPipe, Optuna, Scikit-learn</p>
+          <ul class="bullet-list">
+            <li>
+              Built an end-to-end liveness pipeline on <strong>LCC-FASD</strong> featuring automated face-detection quality filtering, EER-calibrated validation thresholding, and <strong>Optuna</strong> hyperparameter search over focal loss (&gamma; = 2.0), label smoothing, and cosine learning-rate decay.
+            </li>
+            <li>
+              Designed and benchmarked 3 Keras architectures: a custom CNN, <strong>EfficientNet-B0</strong> transfer learning, and a <strong>4-branch residual network</strong> fusing spatial color, noise, edge, and <strong>FFT frequency</strong> representations with dual global pooling.
+            </li>
+            <li>
+              Achieved <strong>95.63% AUC / 10.81% ACER</strong> (11.15% EER) via EfficientNet-B0 and <strong>91.75% AUC / 13.76% ACER</strong> via MultiBranchModel on LCC-FASD, and evaluated cross-domain robustness across 5 unseen datasets (CASIA-FASD, Oulu-NPU, SiW, MSU-FASD, CelebA-Spoof).
+            </li>
+          </ul>
+        </article>
+
+        <article class="project-item">
+          <div class="project-head">
+            <div class="project-title-wrap">
+              <h3>Electricity Load Time-Series Forecasting</h3>
+              <a class="repo-pill" href="https://github.com/Dai-Nguyen1506/Electricity-Load-Diagrams" target="_blank" rel="noopener noreferrer">GitHub</a>
+            </div>
+            <span class="project-meta">Group Project · Feb 2026 – May 2026</span>
+          </div>
+          <p class="tech-stack">Tech Stack: Python, LightGBM, XGBoost, TensorFlow/PyTorch, Statsmodels, Scikit-learn, Meteostat, Pandas</p>
+          <ul class="bullet-list">
+            <li>
+              Analyzed 4 years of hourly panel data (<strong>35,064 timestamps</strong>, 370+ consumers) from <strong>Electricity Load Diagrams</strong>, applying STL decomposition (trend strength 0.793, seasonal strength 0.834), anomaly handling, and temporal train/test splitting.
+            </li>
+            <li>
+              Enriched the series with external weather signals via <strong>Meteostat</strong> and engineered cyclical calendar encoders (sin / cos), holiday indicators, lag structures, and rolling window statistics for multi-horizon forecasting.
+            </li>
+            <li>
+              Benchmarked statistical, ML, and DL models systematically, cutting forecasting error from <strong>14.01% MAPE (SARIMA)</strong> down to <strong>5.71% MAPE (LightGBM)</strong> hourly and <strong>5.18% MAPE (GRU, 90-day window)</strong> on daily aggregated loads.
+            </li>
+          </ul>
+        </article>
+
+        <article class="project-item">
+          <div class="project-head">
+            <div class="project-title-wrap">
+              <h3>Trakora – Automated E-Commerce Price Tracker</h3>
+              <a class="repo-pill" href="https://github.com/SE-FDA-NEU/group2_ai66a_se" target="_blank" rel="noopener noreferrer">GitHub</a>
+            </div>
+            <span class="project-meta">Product Owner &amp; Full-Stack Dev · Oct 2026 – Nov 2026</span>
+          </div>
+          <p class="tech-stack">Tech Stack: FastAPI, React, TypeScript, PostgreSQL, Redis, SQLAlchemy (Async), Docker, Recharts</p>
+          <ul class="bullet-list">
+            <li>
+              Served as <strong>Product Owner</strong> (5-member Scrum team, 12 user stories) and full-stack developer building an automated price tracker with product URL parsing, live price streaming, and gap-aware interactive <strong>Recharts</strong> price history charts.
+            </li>
+            <li>
+              Engineered fake-discount detection badges, target-price alerts, sale-event admin APIs, advance 48-hour sale notifications, real-time USD/VND currency conversion, and Google OAuth / Email OTP authentication.
+            </li>
+            <li>
+              Resolved production Brevo/OTP email flows, normalized API timeouts, built the interactive onboarding/admin dashboards, and configured containerized deployment via <strong>Docker Compose</strong> and <strong>Render</strong>.
+            </li>
+          </ul>
+        </article>
+
+        <article class="project-item">
+          <div class="project-head">
+            <div class="project-title-wrap">
+              <h3>Planify Pro – Hybrid Calendar, To-Do &amp; AI Agent Workspace</h3>
+              <a class="repo-pill" href="https://github.com/kietxuan/ai66a-group8" target="_blank" rel="noopener noreferrer">GitHub</a>
+              <a class="repo-pill repo-pill-demo" href="https://planify-pro-n771.onrender.com/" target="_blank" rel="noopener noreferrer">Live Demo</a>
+            </div>
+            <span class="project-meta">Group Project · Aug 2026 – Nov 2026</span>
+          </div>
+          <p class="tech-stack">Tech Stack: FastAPI, PostgreSQL, Redis, SQLAlchemy (Async), Alembic, JavaScript (ES Modules), Groq LLM API, Docker</p>
+          <ul class="bullet-list">
+            <li>
+              Unified the strengths of <strong>Google Calendar</strong> (multi-view scheduling, drag-and-drop, RFC 5545 recurring events, conflict detection) and <strong>Microsoft To Do</strong> (smart lists, task checklists/steps, reminders) into one responsive workspace.
+            </li>
+            <li>
+              Integrated a <strong>Vietnamese AI Agent</strong> (<code>PlanifyAgent</code>) featuring a multi-step tool-calling loop, confirmation/deletion planning, security guardrails, and local NLP fallback to create, query, and reschedule tasks and events naturally.
+            </li>
+            <li>
+              Bootstrapped the repository architecture, resolved <strong>Alembic</strong> PostgreSQL migrations and OTP/task-completion bugs, refined the dark and light dashboard and to-do UI, and verified <strong>Docker</strong> and <strong>Render</strong> deployment.
+            </li>
+          </ul>
+        </article>
+      </section>
+
+      <!-- TECHNICAL SKILLS -->
+      <section class="cv-section">
+        <h2>Technical Skills</h2>
+        <div class="skills-list">
+          <p><strong>Programming Languages:</strong> Python, SQL, TypeScript, JavaScript, Java, C++ (Basic)</p>
+          <p><strong>Machine &amp; Deep Learning:</strong> PyTorch, TensorFlow, Keras, Scikit-learn, LightGBM, XGBoost, Statsmodels, Optuna, OpenCV, NetworkX</p>
+          <p><strong>AI &amp; Backend:</strong> Spatio-Temporal Graphs, Computer Vision, Time-Series, AI Agents &amp; Tool Calling, FastAPI, SQLAlchemy, Alembic</p>
+          <p><strong>Frontend, Data &amp; DevOps:</strong> React, Recharts, PostgreSQL, Redis, Docker, Docker Compose, Git, GitHub Actions, Linux, Render, LaTeX</p>
+        </div>
+      </section>
+
+      <!-- CERTIFICATIONS & AWARDS -->
+      <section class="cv-section">
+        <h2>Certifications &amp; Awards</h2>
+        <div class="award-row">
+          <div>
+            <strong>Third Prize</strong> – University Scientific Research Competition
+            <div class="award-sub">Topic: Promoting CI/CD and DevSecOps: Tools, Best Practices, and Security Optimization Frameworks</div>
+          </div>
+          <span class="award-year">2025</span>
+        </div>
+        <div class="award-row">
+          <div><strong>IELTS Academic:</strong> Overall Band Score <strong>6.5</strong></div>
+          <span class="award-year">2023</span>
+        </div>
+      </section>
+    </article>
+  </main>
+
+  <script>
+    (function () {
+      const toggle = document.getElementById("theme-toggle");
+      const root = document.documentElement;
+      const saved = localStorage.getItem("cv-theme");
+      if (saved === "dark") {
+        root.setAttribute("data-theme", "dark");
+        toggle.textContent = "Light Mode";
+      }
+      toggle.addEventListener("click", function () {
+        const isDark = root.getAttribute("data-theme") === "dark";
+        if (isDark) {
+          root.removeAttribute("data-theme");
+          localStorage.setItem("cv-theme", "light");
+          toggle.textContent = "Dark Mode";
+        } else {
+          root.setAttribute("data-theme", "dark");
+          localStorage.setItem("cv-theme", "dark");
+          toggle.textContent = "Light Mode";
+        }
+      });
+    })();
+  </script>
+</body>
+</html>

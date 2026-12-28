@@ -1,0 +1,149 @@
+\documentclass[10pt,a4paper]{article}
+
+%----------------------------------------------------------------------------------------
+%	PACKAGES & CONFIGURATIONS (1-Page A4 Layout)
+%----------------------------------------------------------------------------------------
+
+\usepackage[left=0.4in,top=0.34in,right=0.4in,bottom=0.32in]{geometry}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[default]{sourcesans}
+\usepackage{xcolor}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage{parskip}
+\usepackage[hidelinks]{hyperref}
+\usepackage{graphicx}
+
+%----------------------------------------------------------------------------------------
+%	COLORS & TYPOGRAPHY
+%----------------------------------------------------------------------------------------
+
+\definecolor{titleblue}{HTML}{00199E}
+\definecolor{subtitleblue}{HTML}{1A73E8}
+\definecolor{darktext}{HTML}{222222}
+\definecolor{mutedtext}{HTML}{555555}
+
+\color{darktext}
+
+\linespread{1.01}
+\setlength{\parskip}{0.06em}
+\emergencystretch=1.5em
+\hyphenpenalty=5000
+\exhyphenpenalty=5000
+
+\titleformat{\section}
+{\large\bfseries\color{titleblue}}
+{}{0em}{}[{\color{titleblue}\titlerule[0.6pt]}]
+\titlespacing*{\section}{0pt}{0.48em}{0.18em}
+
+\newcommand{\projtitle}[2]{\textcolor{titleblue}{\textbf{#1}} \href{#2}{\textcolor{subtitleblue}{\small\textbf{[GitHub]}}}}
+\newcommand{\techline}[1]{\textcolor{mutedtext}{\small\textit{Tech Stack: #1}}}
+
+\setlist[itemize]{leftmargin=1.15em,itemsep=0.4pt,topsep=1.2pt,parsep=0pt,partopsep=0pt}
+
+\begin{document}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% HEADER & EDUCATION
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\noindent
+\begin{minipage}[t]{0.78\textwidth}
+    {\LARGE\textbf{\textcolor{titleblue}{Nguyen Trong Dai}}} \hspace{0.4em} {\normalsize\textbf{-- AI Engineer Intern}} \\[0.15em]
+    \small
+    Location: Hai Phong, Vietnam \hfill Mobile: +84 969 591 506 \\
+    Email: \href{mailto:nguyentrongdai1506@gmail.com}{nguyentrongdai1506@gmail.com} \hfill GitHub: \href{https://github.com/Dai-Nguyen1506}{github.com/Dai-Nguyen1506} \\
+    LinkedIn: \href{https://www.linkedin.com/in/nguy%E1%BB%85n-%C4%91%E1%BA%A1i-79a145358/}{linkedin.com/in/nguyen-dai} \hfill Kaggle: \href{https://www.kaggle.com/daitoo}{kaggle.com/daitoo}
+
+    \vspace{0.3em}
+    \section*{Education}
+    \noindent
+    \textbf{National Economics University (NEU)} \hfill \textcolor{titleblue}{\textbf{2024 -- Expected 2028}} \\
+    Bachelor of Artificial Intelligence \hfill Current GPA: \textbf{3.42 / 4.00} (8.12 / 10) \\
+    \textit{Scholarship:} Semester Academic Scholarship (Semester 3) \\
+    \textbf{Relevant Coursework:} Machine Learning, Deep Learning, Data Structures \& Algorithms, Database Systems, Probability \& Statistics
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.19\textwidth}
+    \centering
+    \vspace{-0.1cm}
+    \includegraphics[width=0.84\linewidth]{photo.jpg}
+\end{minipage}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% PROJECTS (5 Core Repositories)
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\section*{Projects}
+
+\noindent
+\projtitle{Freeway High-Density Traffic Early Warning System}{https://github.com/Dai-Nguyen1506/gat-traffic-warning} \hfill \small\textit{Personal Research $\cdot$ Nov 2026 -- Dec 2026} \\
+\techline{Python, PyTorch, Scikit-learn, NetworkX, NumPy, Pandas, LaTeX (IEEE / Beamer)}
+\begin{itemize}
+    \item \textbf{Early Warning Formulation:} Defined sustained high-density congestion onset across 15/30/60-min horizons via a self-calibrated fundamental diagram rule ($v < 0.60\,v_{\mathrm{ff}}$ and $o > o_{\mathrm{sat}}$ at 90\% peak capacity) with persistence filtering ($D_{\min}$ preserving $\ge 95\%$ duration mass) and Chen et al.\ (2003) neighbor-pair imputation (0 residual faults).
+    \item \textbf{Asymmetric Pinball Loss:} Replaced symmetric L1/L2 regression (which smooths toward the median and misses onset tails) with \textbf{Asymmetric Pinball Loss} ($q_{\mathrm{Occ}}=0.90$, $q_{\mathrm{Speed}}=0.10$) on a bidirectional diffusion graph GRU (\textbf{BiDiff-GRU}), improving 60-min Episode DR by \textbf{+70.6 pts} on \textbf{PeMS08} (\textbf{19.93\% $\rightarrow$ 90.53\%}, \textbf{38.16 min} lead time, \textbf{1.22\% FAR}).
+    \item \textbf{Cross-City Generalization:} Validated 6 inductive models in \textbf{zero-shot transfer} (\textbf{PeMS08 $\rightarrow$ PeMS04}), reaching \textbf{88.65\% Episode DR} (\textbf{1.92\% FAR}) with BiDiff-GRU and \textbf{92.06\% DR} with GBDT-2Way; authored a 5-page IEEE paper and 20-slide Beamer deck.
+\end{itemize}
+
+\vspace{0.26em}
+\noindent
+\projtitle{Face Anti-Spoofing Detection System}{https://github.com/Dai-Nguyen1506/face-anti-spoofing} \hfill \small\textit{Personal Project $\cdot$ Oct 2026 -- Dec 2026} \\
+\techline{Python, TensorFlow/Keras, OpenCV, MediaPipe, Optuna, Scikit-learn}
+\begin{itemize}
+    \item Built an end-to-end liveness pipeline on \textbf{LCC-FASD} featuring automated face-detection quality filtering, EER-calibrated validation thresholding, and \textbf{Optuna} hyperparameter search over focal loss ($\gamma=2.0$), label smoothing, and cosine learning-rate decay.
+    \item Designed and benchmarked 3 Keras architectures: a custom CNN, \textbf{EfficientNet-B0} transfer learning, and a \textbf{4-branch residual network} fusing spatial color, noise, edge, and \textbf{FFT frequency} representations with dual global pooling.
+    \item Achieved \textbf{95.63\% AUC / 10.81\% ACER} (11.15\% EER) via EfficientNet-B0 and \textbf{91.75\% AUC / 13.76\% ACER} via MultiBranchModel on LCC-FASD, and evaluated cross-domain robustness across 5 unseen datasets (CASIA-FASD, Oulu-NPU, SiW, MSU-FASD, CelebA-Spoof).
+\end{itemize}
+
+\vspace{0.26em}
+\noindent
+\projtitle{Electricity Load Time-Series Forecasting}{https://github.com/Dai-Nguyen1506/Electricity-Load-Diagrams} \hfill \small\textit{Group Project $\cdot$ Feb 2026 -- May 2026} \\
+\techline{Python, LightGBM, XGBoost, TensorFlow/PyTorch, Statsmodels, Scikit-learn, Meteostat, Pandas}
+\begin{itemize}
+    \item Analyzed 4 years of hourly panel data (\textbf{35,064 timestamps}, 370+ consumers) from \textbf{Electricity Load Diagrams}, applying STL decomposition (trend strength 0.793, seasonal strength 0.834), anomaly handling, and temporal train/test splitting.
+    \item Enriched the series with external weather signals via \textbf{Meteostat} and engineered cyclical calendar encoders ($\sin/\cos$), holiday indicators, lag structures, and rolling window statistics for multi-horizon forecasting.
+    \item Benchmarked statistical, ML, and DL models systematically, cutting forecasting error from \textbf{14.01\% MAPE (SARIMA)} down to \textbf{5.71\% MAPE (LightGBM)} hourly and \textbf{5.18\% MAPE (GRU, 90-day window)} on daily aggregated loads.
+\end{itemize}
+
+\vspace{0.26em}
+\noindent
+\projtitle{Trakora -- Automated E-Commerce Price Tracker}{https://github.com/SE-FDA-NEU/group2_ai66a_se} \hfill \small\textit{Product Owner \& Full-Stack Dev $\cdot$ Oct 2026 -- Nov 2026} \\
+\techline{FastAPI, React, TypeScript, PostgreSQL, Redis, SQLAlchemy (Async), Docker, Recharts}
+\begin{itemize}
+    \item Served as \textbf{Product Owner} (5-member Scrum team, 12 user stories) and full-stack developer building an automated price tracker with product URL parsing, live price streaming, and gap-aware interactive \textbf{Recharts} price history charts.
+    \item Engineered fake-discount detection badges, target-price alerts, sale-event admin APIs, advance 48-hour sale notifications, real-time USD/VND currency conversion, and Google OAuth / Email OTP authentication.
+    \item Resolved production Brevo/OTP email flows, normalized API timeouts, built the interactive onboarding/admin dashboards, and configured containerized deployment via \textbf{Docker Compose} and \textbf{Render}.
+\end{itemize}
+
+\vspace{0.26em}
+\noindent
+\projtitle{Planify Pro -- Hybrid Calendar, To-Do \& AI Agent Workspace}{https://github.com/kietxuan/ai66a-group8} \hfill \small\textit{Group Project $\cdot$ Aug 2026 -- Nov 2026} \\
+\techline{FastAPI, PostgreSQL, Redis, SQLAlchemy (Async), Alembic, JavaScript (ES Modules), Groq LLM API, Docker}
+\begin{itemize}
+    \item Unified the strengths of \textbf{Google Calendar} (multi-view scheduling, drag-and-drop, RFC 5545 recurring events, conflict detection) and \textbf{Microsoft To Do} (smart lists, task checklists/steps, reminders) into one responsive workspace (\href{https://planify-pro-n771.onrender.com/}{\textcolor{subtitleblue}{Live Demo}}).
+    \item Integrated a \textbf{Vietnamese AI Agent} (\texttt{PlanifyAgent}) featuring a multi-step tool-calling loop, confirmation/deletion planning, security guardrails, and local NLP fallback to create, query, and reschedule tasks and events naturally.
+    \item Bootstrapped the repository architecture, resolved \textbf{Alembic} PostgreSQL migrations and OTP/task-completion bugs, refined the dark and light dashboard and to-do UI, and verified \textbf{Docker} and \textbf{Render} deployment.
+\end{itemize}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% TECHNICAL SKILLS
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\section*{Technical Skills}
+\noindent
+\textbf{Programming Languages:} Python, SQL, TypeScript, JavaScript, Java, C++ (Basic) \\
+\textbf{Machine \& Deep Learning:} PyTorch, TensorFlow, Keras, Scikit-learn, LightGBM, XGBoost, Statsmodels, Optuna, OpenCV, NetworkX \\
+\textbf{AI \& Backend:} Spatio-Temporal Graphs, Computer Vision, Time-Series, AI Agents \& Tool Calling, FastAPI, SQLAlchemy, Alembic \\
+\textbf{Frontend, Data \& DevOps:} React, Recharts, PostgreSQL, Redis, Docker, Docker Compose, Git, GitHub Actions, Linux, Render, LaTeX
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% CERTIFICATIONS & AWARDS
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\section*{Certifications \& Awards}
+\noindent
+\textbf{Third Prize} -- University Scientific Research Competition \hfill \textit{2025} \\
+\textit{Topic: Promoting CI/CD and DevSecOps: Tools, Best Practices, and Security Optimization Frameworks} \\
+\textbf{IELTS Academic:} Overall Band Score \textbf{6.5} \hfill \textit{2023}
+
+\end{document}
